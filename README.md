@@ -25,7 +25,7 @@ Abrir http://localhost:5173/
 
 ## Declaración de uso de IA
 
-Herramienta: Claude (Anthropic).
+Herramienta: Claude (Anthropic) y GitHub Copilot, para ordenar el código.
 
 Qué pedí: que desarrollara el laboratorio a partir del enunciado y me diera
 una guía paso a paso.
