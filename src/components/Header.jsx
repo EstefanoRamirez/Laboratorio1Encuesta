@@ -1,2 +1,6 @@
-const App = () => <h1>Encuesta de la clase</h1>;
-export default App;
+const Header = () => (
+<header>
+<h1>Encuesta de la clase</h1>
+</header>
+);
+export default Header;
