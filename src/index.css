@@ -1,35 +1,50 @@
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  background: #f4f6fb;
-  color: #1f2937;
+:root {
+  --navy: #0b1f4d;
+  --navy-light: #1d4ed8;
+  --text: #1e293b;
+  --muted: #64748b;
+  --line: #dbe2ee;
 }
 
-header,
-footer {
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #eef2f8;
+  color: var(--text);
+}
+
+header {
+  background: linear-gradient(135deg, var(--navy), #163a82);
+  color: #fff;
   text-align: center;
-  padding: 12px;
+  padding: 36px 16px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
 }
 
 main {
-  max-width: 640px;
-  margin: 0 auto;
+  max-width: 680px;
+  margin: 28px auto;
   padding: 0 16px;
 }
 
 .panel {
   background: #fff;
-  border: 1px solid #d1d5db;
-  border-radius: 8px;
-  padding: 0 16px 16px;
-  margin-bottom: 16px;
+  border-top: 5px solid var(--navy);
+  box-shadow: 0 8px 24px rgba(11, 31, 77, 0.1);
+  padding: 8px 28px 24px;
+  margin-bottom: 24px;
 }
 
-.question-card {
-  margin-bottom: 12px;
+.panel h2 {
+  color: var(--navy);
 }
 
 label {
+  font-weight: 600;
   margin-right: 8px;
 }
 
@@ -40,12 +55,71 @@ button {
   font: inherit;
 }
 
+input:not([type="radio"], [type="checkbox"]),
+select,
 textarea {
   display: block;
   width: 100%;
   box-sizing: border-box;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: #f8fafc;
 }
 
-.choice-option input {
-  margin-right: 6px;
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--navy-light);
+  outline-offset: 2px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--navy);
+  margin: 0 8px 0 0;
+}
+
+button {
+  background: var(--navy);
+  color: #fff;
+  border: 0;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #163a82;
+}
+
+#email-hint,
+#options-hint,
+.question-card > legend + p {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.question-card {
+  border: 1px solid var(--line);
+  padding: 4px 18px 10px;
+  margin: 0 0 16px;
+}
+
+.question-card legend {
+  color: var(--navy);
+  font-weight: 700;
+  padding: 0 6px;
+}
+
+.choice-option label {
+  font-weight: 400;
+}
+
+footer {
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  padding: 12px;
 }
