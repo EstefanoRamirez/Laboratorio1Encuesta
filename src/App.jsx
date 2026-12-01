@@ -5,6 +5,7 @@ import RegisterForm from "./components/RegisterForm.jsx";
 import QuestionCard from "./components/QuestionCard.jsx";
 import ChoiceOption from "./components/ChoiceOption.jsx";
 import TextAnswer from "./components/TextAnswer.jsx";
+import AdminQuestionForm from "./components/AdminQuestionForm.jsx";
 import questions from "./data/questions.js";
 const App = () => (
 <>
@@ -57,6 +58,9 @@ total={questions.length}
 >
 <TextAnswer questionId={questions[2].id} />
 </QuestionCard>
+</Panel>
+<Panel id="admin" title="Administración">
+<AdminQuestionForm />
 </Panel>
 </main>
 <Footer />
