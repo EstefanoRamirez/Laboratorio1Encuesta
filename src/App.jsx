@@ -3,6 +3,8 @@ import Footer from "./components/Footer.jsx";
 import Panel from "./components/Panel.jsx";
 import RegisterForm from "./components/RegisterForm.jsx";
 import QuestionCard from "./components/QuestionCard.jsx";
+import ChoiceOption from "./components/ChoiceOption.jsx";
+import TextAnswer from "./components/TextAnswer.jsx";
 import questions from "./data/questions.js";
 const App = () => (
 <>
@@ -16,17 +18,45 @@ const App = () => (
 question={questions[0]}
 number={1}
 total={questions.length}
+>
+<ChoiceOption
+questionId={questions[0].id}
+option={questions[0].options[0]}
 />
+<ChoiceOption
+questionId={questions[0].id}
+option={questions[0].options[1]}
+/>
+<ChoiceOption
+questionId={questions[0].id}
+option={questions[0].options[2]}
+/>
+</QuestionCard>
 <QuestionCard
 question={questions[1]}
 number={2}
 total={questions.length}
+>
+<ChoiceOption
+questionId={questions[1].id}
+option={questions[1].options[0]}
 />
+<ChoiceOption
+questionId={questions[1].id}
+option={questions[1].options[1]}
+/>
+<ChoiceOption
+questionId={questions[1].id}
+option={questions[1].options[2]}
+/>
+</QuestionCard>
 <QuestionCard
 question={questions[2]}
 number={3}
 total={questions.length}
-/>
+>
+<TextAnswer questionId={questions[2].id} />
+</QuestionCard>
 </Panel>
 </main>
 <Footer />
