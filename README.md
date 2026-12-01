@@ -1,16 +1,23 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+# Encuesta de la clase
+Laboratorio 1 de Programación Integrativa de Componentes Web (ESPE).
+Interfaz en React con tres pantallas: registro, preguntas y administración.
+Autor: Carlos Estéfano Ramírez Cevallos
+## Cómo ejecutar
+Requiere Node 22 LTS.
+```bash
+npm install
+npm run dev
+```
+Abrir http://localhost:5173/
+## Estructura
+- `src/components`: un componente por archivo.
+- `src/data/questions.js`: preguntas de prueba.
+- `src/App.jsx`: compone las tres pantallas.
+## Declaración de uso de IA
+Herramienta: Claude (Anthropic).
+Qué pedí: que desarrollara el laboratorio a partir del enunciado y me diera
+una guía paso a paso.
+Qué hizo la IA:
+- Separó la interfaz en ocho componentes dentro de `src/components`.
+- Creó `Panel` y pasó las opciones a `QuestionCard` como `children`.
+- Asoció cada campo con su etiqueta y agregó las descripciones accesibles.
