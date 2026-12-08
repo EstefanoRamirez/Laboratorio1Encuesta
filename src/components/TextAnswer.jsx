@@ -8,6 +8,7 @@ const TextAnswer = ({ questionId, value, onAnswer }) => {
         id={id}
         name={`question-${questionId}`}
         rows="3"
+        value={value}
         onChange={(event) => onAnswer(questionId, event.target.value)}
       />
     </p>

@@ -39,16 +39,19 @@ const App = () => {
           <ChoiceOption
             questionId={questions[0].id}
             option={questions[0].options[0]}
+            checked={answers[questions[0].id] === questions[0].options[0].value}
             onAnswer={handleAnswer}
           />
           <ChoiceOption
             questionId={questions[0].id}
             option={questions[0].options[1]}
+            checked={answers[questions[0].id] === questions[0].options[1].value}
             onAnswer={handleAnswer}
           />
           <ChoiceOption
             questionId={questions[0].id}
             option={questions[0].options[2]}
+            checked={answers[questions[0].id] === questions[0].options[2].value}
             onAnswer={handleAnswer}
           />
           </QuestionCard>
@@ -60,16 +63,19 @@ const App = () => {
           <ChoiceOption
             questionId={questions[1].id}
             option={questions[1].options[0]}
+            checked={answers[questions[1].id] === questions[1].options[0].value}
             onAnswer={handleAnswer}
           />
           <ChoiceOption
             questionId={questions[1].id}
             option={questions[1].options[1]}
+            checked={answers[questions[1].id] === questions[1].options[1].value}
             onAnswer={handleAnswer}
           />
           <ChoiceOption
             questionId={questions[1].id}
             option={questions[1].options[2]}
+            checked={answers[questions[1].id] === questions[1].options[2].value}
             onAnswer={handleAnswer}
           />
           </QuestionCard>
@@ -80,6 +86,7 @@ const App = () => {
           >
             <TextAnswer
               questionId={questions[2].id}
+            value={answers[questions[2].id] ?? ""}
               onAnswer={handleAnswer}
             />
           </QuestionCard>
