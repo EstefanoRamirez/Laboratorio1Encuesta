@@ -123,3 +123,8 @@ footer {
   text-align: center;
   padding: 12px;
 }
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
